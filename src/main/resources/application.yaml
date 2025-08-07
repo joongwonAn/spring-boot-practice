@@ -1,0 +1,28 @@
+management:
+  info:
+    env:
+      enabled: true
+    git:
+      enabled: true
+      mode: full
+  endpoint:
+    health:
+      show-details: always
+  endpoints:
+    web:
+      exposure:
+        exclude: ''
+        include: '*'
+  health:
+    defaults:
+      enabled: true
+    db:
+      enabled: true
+info:
+  app:
+    name: Spring Actuator Application
+    description: Spring BootActuator Practice
+    version: 1.0.0
+  team:
+    name: CodeIt Backend Team
+    contact: lucky@cat.house
